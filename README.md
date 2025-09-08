@@ -8,8 +8,6 @@ Esta atividade foi desenvolvida como parte das práticas da disciplina de **Dese
 
 No momento, o site ainda **não está disponível**. Assim que for finalizado, o link será adicionado aqui.
 
-
-
 ## 🛠 Tecnologia Utilizada
 
 - HTML5
